@@ -1,0 +1,46 @@
+/* === Reset i zmienne === */
+:root {
+  --color-primary: #007bff;
+  --color-accent: #17a2b8;
+  --color-highlight: #ffc107;
+  --color-bg: #1e1e2e;
+  --color-text: #e0e0e0;
+  --color-border: #444;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212;
+  color: var(--color-text);
+}
+
+/* TODO: stylowanie karty gracza */
+.player-card {
+  max-width: 500px; 
+  margin: 40px auto; 
+  padding: 20px;
+  border: 3px solid var(--color-primary);
+  background-color: var(--color-bg);
+}
+
+.card-section{
+  padding: 10px;
+  margin: 10px;
+  border: 1px solid white;
+  border-radius: 8px;
+}
+
+.bio {
+  border-left: 4px solid #28a745;
+}
+
+.equipment {
+  border-left: 4px solid #fd7e14;
+}
+
+.achievements {
+  border-left: 4px dashed #6f42c1;
+}
+
